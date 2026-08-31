@@ -106,4 +106,4 @@
 #--platform linux/arm64 victoriametrics/config-reloader:v0.68.1
 #kubernetes:v1.30.5
 #neo4j:2026.02.2
---platform linux/arm64 apache/apisix:3.18.0-debian
+--platform=linux/arm64 apache/apisix:3.18.0-debian
