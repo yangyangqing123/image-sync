@@ -107,5 +107,6 @@
 #kubernetes:v1.30.5
 #neo4j:2026.02.2
 #--platform=linux/arm64 apache/apisix:3.18.0-debian
-apache/apisix:3.21.0-debian
-apache/apisix-ingress-controller:2.2.0
+# error apache/apisix:3.21.0-debian
+# error apache/apisix-ingress-controller:2.2.0
+swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/apache/apisix:3.21.0-debian
