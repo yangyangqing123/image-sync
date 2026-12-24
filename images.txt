@@ -109,4 +109,5 @@
 #--platform=linux/arm64 apache/apisix:3.18.0-debian
 # error apache/apisix:3.21.0-debian
 # error apache/apisix-ingress-controller:2.2.0
-swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/apache/apisix:3.21.0-debian
+# swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/apache/apisix:3.21.0-debian
+--platform=linux/arm64 apache/apisix:3.21.0-debian
